@@ -1,10 +1,25 @@
-## [v5.0.1]
+## [v5.0.4]
 
 ### Added
 
 | Issue | Comment |
-| ----- | Support for Wazuh 5.0.1 |
+| ----- | ------- |
 
+### Changed
+
+| Issue | Comment |
+| ----- | ------- |
+
+### Removed
+
+| Issue | Comment |
+| ----- | ------- |
+
+### Fixed
+
+| Issue | Comment |
+| ----- | ------- |
 
 ## Prior versions
 
+- [v5.0.0](https://github.com/wazuh/wazuh-dashboard-alerting/blob/v5.0.0/CHANGELOG.md)
